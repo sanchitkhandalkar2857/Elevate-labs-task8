@@ -1,0 +1,7 @@
+1. The West region has the highest sales performance.
+
+2. Technology category generated the most revenue.
+
+3. Sales increased during year-end months.
+
+4. Central region has the lowest sales.
